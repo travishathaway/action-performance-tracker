@@ -4,7 +4,7 @@
     "repo": "conda",
     "title": "GitHub Actions Performance Tracker",
     "description": "Monitor the duration and success rate of GitHub Actions workflows over time.",
-    "last_updated": "2026-12-05T02:02:15Z"
+    "last_updated": "2026-12-06T02:02:35Z"
   },
   "workflows": {
     "12042738": {
@@ -4408,6 +4408,20 @@
           "html_url": "https://github.com/conda/conda/actions/runs/47263583231",
           "head_branch": "main",
           "head_sha": "512200eda69c6241fc2f26b322720eb104ec2f58",
+          "skipped_jobs": 0
+        },
+        {
+          "id": 47476486874,
+          "run_number": 1948,
+          "event": "schedule",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-05T04:02:33Z",
+          "updated_at": "2026-12-05T04:03:35Z",
+          "duration_seconds": 62,
+          "html_url": "https://github.com/conda/conda/actions/runs/47476486874",
+          "head_branch": "main",
+          "head_sha": "aab44556479b3fe6ffe4173eee39bbbe3385ee31",
           "skipped_jobs": 0
         }
       ]
@@ -44217,6 +44231,20 @@
           "html_url": "https://github.com/conda/conda/actions/runs/47278429445",
           "head_branch": "main",
           "head_sha": "512200eda69c6241fc2f26b322720eb104ec2f58",
+          "skipped_jobs": 0
+        },
+        {
+          "id": 47486902174,
+          "run_number": 1747,
+          "event": "schedule",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-05T06:03:03Z",
+          "updated_at": "2026-12-05T06:03:17Z",
+          "duration_seconds": 14,
+          "html_url": "https://github.com/conda/conda/actions/runs/47486902174",
+          "head_branch": "main",
+          "head_sha": "aab44556479b3fe6ffe4173eee39bbbe3385ee31",
           "skipped_jobs": 0
         }
       ]
@@ -115948,6 +115976,20 @@
           "html_url": "https://github.com/conda/conda/actions/runs/47391688116",
           "head_branch": "release-notes-26.11.0",
           "head_sha": "995f7a7c833660d93390f3fbfd39ff463af1c47d",
+          "skipped_jobs": 0
+        },
+        {
+          "id": 47400245868,
+          "run_number": 29759,
+          "event": "pull_request_target",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-04T18:40:35Z",
+          "updated_at": "2026-12-04T18:41:04Z",
+          "duration_seconds": 29,
+          "html_url": "https://github.com/conda/conda/actions/runs/47400245868",
+          "head_branch": "docs/new-features-page-updates-26.11",
+          "head_sha": "0c8c6b0d66bcdc1de89fce25cb960efd5585de40",
           "skipped_jobs": 0
         },
         {
@@ -189424,7 +189466,7 @@
           "html_url": "https://github.com/conda/conda/actions/runs/47161092075",
           "head_branch": "main",
           "head_sha": "512200eda69c6241fc2f26b322720eb104ec2f58",
-          "skipped_jobs": null
+          "skipped_jobs": 1
         },
         {
           "id": 47177714929,
@@ -189494,7 +189536,7 @@
           "html_url": "https://github.com/conda/conda/actions/runs/47353977902",
           "head_branch": "fix/canary-arm64-launcher-test",
           "head_sha": "146f9f055742a775e0c3d255568f6ebde6c8f64b",
-          "skipped_jobs": null
+          "skipped_jobs": 1
         },
         {
           "id": 47360239566,
@@ -189635,6 +189677,20 @@
           "head_branch": "docs/new-features-page-updates-26.11",
           "head_sha": "0c8c6b0d66bcdc1de89fce25cb960efd5585de40",
           "skipped_jobs": 10
+        },
+        {
+          "id": 47555017096,
+          "run_number": 16990,
+          "event": "schedule",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-05T18:39:36Z",
+          "updated_at": "2026-12-05T19:52:53Z",
+          "duration_seconds": 4397,
+          "html_url": "https://github.com/conda/conda/actions/runs/47555017096",
+          "head_branch": "main",
+          "head_sha": "aab44556479b3fe6ffe4173eee39bbbe3385ee31",
+          "skipped_jobs": 0
         }
       ]
     },
@@ -207903,6 +207959,20 @@
           "html_url": "https://github.com/conda/conda/actions/runs/46629251913",
           "head_branch": "main",
           "head_sha": "ed3bde8515aee49ebfd28ef09d41c2bbcd9769f6",
+          "skipped_jobs": 0
+        },
+        {
+          "id": 47508035034,
+          "run_number": 130,
+          "event": "dynamic",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-05T10:10:58Z",
+          "updated_at": "2026-12-05T10:13:06Z",
+          "duration_seconds": 128,
+          "html_url": "https://github.com/conda/conda/actions/runs/47508035034",
+          "head_branch": "main",
+          "head_sha": "aab44556479b3fe6ffe4173eee39bbbe3385ee31",
           "skipped_jobs": 0
         }
       ]
@@ -282567,6 +282637,20 @@
           "head_branch": "main",
           "head_sha": "aab44556479b3fe6ffe4173eee39bbbe3385ee31",
           "skipped_jobs": 2
+        },
+        {
+          "id": 47562127276,
+          "run_number": 5268,
+          "event": "workflow_run",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-05T19:52:55Z",
+          "updated_at": "2026-12-05T20:11:14Z",
+          "duration_seconds": 1099,
+          "html_url": "https://github.com/conda/conda/actions/runs/47562127276",
+          "head_branch": "main",
+          "head_sha": "aab44556479b3fe6ffe4173eee39bbbe3385ee31",
+          "skipped_jobs": 2
         }
       ]
     },
@@ -322487,6 +322571,20 @@
           "skipped_jobs": 0
         },
         {
+          "id": 47389078655,
+          "run_number": 2831,
+          "event": "workflow_run",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-04T17:37:57Z",
+          "updated_at": "2026-12-04T17:38:17Z",
+          "duration_seconds": 20,
+          "html_url": "https://github.com/conda/conda/actions/runs/47389078655",
+          "head_branch": "main",
+          "head_sha": "aab44556479b3fe6ffe4173eee39bbbe3385ee31",
+          "skipped_jobs": 0
+        },
+        {
           "id": 47389749076,
           "run_number": 2832,
           "event": "workflow_run",
@@ -322566,6 +322664,20 @@
           "updated_at": "2026-12-04T19:45:51Z",
           "duration_seconds": 1,
           "html_url": "https://github.com/conda/conda/actions/runs/47411667452",
+          "head_branch": "main",
+          "head_sha": "aab44556479b3fe6ffe4173eee39bbbe3385ee31",
+          "skipped_jobs": null
+        },
+        {
+          "id": 47562127250,
+          "run_number": 2838,
+          "event": "workflow_run",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2026-12-05T19:52:55Z",
+          "updated_at": "2026-12-05T19:52:56Z",
+          "duration_seconds": 1,
+          "html_url": "https://github.com/conda/conda/actions/runs/47562127250",
           "head_branch": "main",
           "head_sha": "aab44556479b3fe6ffe4173eee39bbbe3385ee31",
           "skipped_jobs": null
@@ -340550,6 +340662,34 @@
           "updated_at": "2026-12-04T17:42:25Z",
           "duration_seconds": 43,
           "html_url": "https://github.com/conda/conda/actions/runs/47389749453",
+          "head_branch": "main",
+          "head_sha": "aab44556479b3fe6ffe4173eee39bbbe3385ee31",
+          "skipped_jobs": null
+        },
+        {
+          "id": 47399154964,
+          "run_number": 40,
+          "event": "push",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-04T18:34:22Z",
+          "updated_at": "2026-12-04T18:34:53Z",
+          "duration_seconds": 31,
+          "html_url": "https://github.com/conda/conda/actions/runs/47399154964",
+          "head_branch": "26.11.x",
+          "head_sha": "1b0423ea200ed152de2c75807e6df7be117abf70",
+          "skipped_jobs": 0
+        },
+        {
+          "id": 47399243460,
+          "run_number": 41,
+          "event": "workflow_run",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-12-04T18:34:52Z",
+          "updated_at": "2026-12-04T18:35:00Z",
+          "duration_seconds": 8,
+          "html_url": "https://github.com/conda/conda/actions/runs/47399243460",
           "head_branch": "main",
           "head_sha": "aab44556479b3fe6ffe4173eee39bbbe3385ee31",
           "skipped_jobs": null
